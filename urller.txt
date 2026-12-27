@@ -1,0 +1,5 @@
+http://192.168.56.102/
+http://192.168.56.102/dvwa/
+http://192.168.56.102/olmayan-sayfa
+http://192.168.56.102/phpmyadmin/
+http://192.168.56.102:9999/kapali-port
