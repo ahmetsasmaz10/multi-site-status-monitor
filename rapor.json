@@ -1,0 +1,51 @@
+{
+    "tarama_zamani": "2026-12-26 23:13:04",
+    "toplam_url": 5,
+    "bulgular": [
+        {
+            "url": "http://192.168.56.102/",
+            "timestamp": "2026-12-26 23:13:01",
+            "status_code": 200,
+            "response_time_ms": 40.5,
+            "error": null,
+            "severity": "INFO",
+            "öneri": "Servis normal calisiyor ve yanit suresi kabul edilebilir seviyede."
+        },
+        {
+            "url": "http://192.168.56.102/dvwa/",
+            "timestamp": "2026-12-26 23:13:02",
+            "status_code": 302,
+            "response_time_ms": 319.81,
+            "error": null,
+            "severity": "INFO",
+            "öneri": "Yonlendirme tespit edildi. Hedef URL'nin guncel ve guvenli (HTTPS) oldugunu dogrulayin."
+        },
+        {
+            "url": "http://192.168.56.102/olmayan-sayfa",
+            "timestamp": "2026-12-26 23:13:02",
+            "status_code": 404,
+            "response_time_ms": 106.77,
+            "error": null,
+            "severity": "MEDIUM",
+            "öneri": "Kaynak bulunamadi. Baglanti adresinin dogrulugunu veya kaldirilan dizinleri kontrol edin."
+        },
+        {
+            "url": "http://192.168.56.102/phpmyadmin/",
+            "timestamp": "2026-12-26 23:13:02",
+            "status_code": 404,
+            "response_time_ms": 77.97,
+            "error": null,
+            "severity": "MEDIUM",
+            "öneri": "Kaynak bulunamadi. Baglanti adresinin dogrulugunu veya kaldirilan dizinleri kontrol edin."
+        },
+        {
+            "url": "http://192.168.56.102:9999/kapali-port",
+            "timestamp": "2026-12-26 23:13:04",
+            "status_code": null,
+            "response_time_ms": 2073.76,
+            "error": "<urlopen error [WinError 10061] Hedef makine etkin olarak reddettiğinden bağlantı kurulamadı>",
+            "severity": "HIGH",
+            "öneri": "Hedef sunucuya erisilemiyor. Ag baglantisini, DNS ayarlarini ve servis durumunu kontrol edin."
+        }
+    ]
+}
